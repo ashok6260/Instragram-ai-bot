@@ -1,12 +1,14 @@
 {
   "name": "instagram-ai-bot",
   "version": "1.0.0",
+  "description": "Instagram AI automation agent using Meta Webhooks, Gemini API and Instagram Graph API",
   "main": "index.js",
+  "license": "ISC",
   "scripts": {
     "start": "node index.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": "22.x"
   },
   "dependencies": {
     "axios": "^1.7.9",
